@@ -352,6 +352,22 @@
     "deletedAt": null
   },
   {
+    "id": "d91dae51-0580-4cc2-bf0a-b40a92f939a7",
+    "artist": "Andy Williams",
+    "title": "It’s The Most Wonderful Time Of The Year",
+    "notes": "",
+    "username": "matt",
+    "favorite": false,
+    "duet": false,
+    "learn": false,
+    "retry": false,
+    "avoid": false,
+    "tags": [],
+    "createdAt": "2026-12-24T02:26:25.490Z",
+    "updatedAt": "2026-12-24T02:26:25.490Z",
+    "deletedAt": null
+  },
+  {
     "id": "35b7c8d0-e38d-4eae-b358-a34f876bcbdf",
     "artist": "Audioslave",
     "title": "Like A Stone",
@@ -1911,7 +1927,7 @@
     "username": "matt",
     "favorite": false,
     "duet": false,
-    "learn": true,
+    "learn": false,
     "retry": false,
     "avoid": false,
     "tags": [],
@@ -1965,6 +1981,22 @@
     "tags": [],
     "createdAt": "2025-12-17T06:39:24.688Z",
     "updatedAt": "2025-12-17T06:39:24.688Z",
+    "deletedAt": null
+  },
+  {
+    "id": "ff32d3b2-cf43-49f8-b98c-531c6ba3be16",
+    "artist": "Danny Elfman",
+    "title": "What’s This",
+    "notes": "",
+    "username": "matt",
+    "favorite": false,
+    "duet": false,
+    "learn": false,
+    "retry": false,
+    "avoid": false,
+    "tags": [],
+    "createdAt": "2026-12-24T04:10:26.726Z",
+    "updatedAt": "2026-12-24T04:10:26.726Z",
     "deletedAt": null
   },
   {
@@ -4096,6 +4128,22 @@
     "deletedAt": null
   },
   {
+    "id": "51950c16-9839-4ec4-a887-f7f341e07d61",
+    "artist": "José Feliciano",
+    "title": "Feliz Navidad",
+    "notes": "",
+    "username": "matt",
+    "favorite": false,
+    "duet": false,
+    "learn": false,
+    "retry": false,
+    "avoid": false,
+    "tags": [],
+    "createdAt": "2026-12-24T01:53:24.368Z",
+    "updatedAt": "2026-12-24T01:53:24.368Z",
+    "deletedAt": null
+  },
+  {
     "id": "6e283fdf-a026-404e-9c5b-b6c2ba5cc453",
     "artist": "Journey",
     "title": "Don't Stop Believing",
@@ -4477,6 +4525,22 @@
     "tags": [],
     "createdAt": "2026-04-09T05:19:18.030Z",
     "updatedAt": "2026-04-09T05:19:18.030Z",
+    "deletedAt": null
+  },
+  {
+    "id": "cc711c4e-8ce8-45a2-920f-751bb6e25eb0",
+    "artist": "Lou Monte",
+    "title": "Dominic The Donkey",
+    "notes": "",
+    "username": "matt",
+    "favorite": false,
+    "duet": false,
+    "learn": false,
+    "retry": false,
+    "avoid": false,
+    "tags": [],
+    "createdAt": "2026-12-24T02:11:36.069Z",
+    "updatedAt": "2026-12-24T02:11:36.069Z",
     "deletedAt": null
   },
   {
@@ -7197,6 +7261,22 @@
     "tags": [],
     "createdAt": "2025-12-17T06:39:24.688Z",
     "updatedAt": "2025-12-17T06:39:24.688Z",
+    "deletedAt": null
+  },
+  {
+    "id": "466c0aea-ff1d-41ba-b2e4-a5137f6f4bc6",
+    "artist": "Thurl Ravencroft",
+    "title": "You’re A Mean One Mr Grinch",
+    "notes": "",
+    "username": "matt",
+    "favorite": false,
+    "duet": false,
+    "learn": false,
+    "retry": false,
+    "avoid": false,
+    "tags": [],
+    "createdAt": "2026-12-24T01:21:06.184Z",
+    "updatedAt": "2026-12-24T01:21:06.184Z",
     "deletedAt": null
   },
   {

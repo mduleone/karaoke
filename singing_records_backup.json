@@ -3913,5 +3913,86 @@
     "username": "matt",
     "sungAt": "2026-12-14T05:25:26.556Z",
     "deletedAt": null
+  },
+  {
+    "id": "03365735-8975-484e-bf90-59f96b95ea0e",
+    "songId": "d26dd93a-7fce-4a27-9f33-34fda99cf4ec",
+    "songName": "Joy to the World",
+    "songArtist": "Three Dog Night",
+    "username": "matt",
+    "sungAt": "2026-12-24T01:12:53.449Z",
+    "deletedAt": null
+  },
+  {
+    "id": "e4b19dea-586f-417f-b9b7-0feaabd24644",
+    "songId": "466c0aea-ff1d-41ba-b2e4-a5137f6f4bc6",
+    "songName": "You’re A Mean One Mr Grinch",
+    "songArtist": "Thurl Ravencroft",
+    "username": "matt",
+    "sungAt": "2026-12-24T01:48:44.724Z",
+    "deletedAt": null
+  },
+  {
+    "id": "c250e02e-4cff-48be-93d6-4dd9163fccfc",
+    "songId": "57da23d6-501a-471f-a1c5-20f24285c35e",
+    "songName": "I Won't be Home for Christmas",
+    "songArtist": "Blink 182",
+    "username": "matt",
+    "sungAt": "2026-12-24T01:48:57.220Z",
+    "deletedAt": null
+  },
+  {
+    "id": "2aa3f229-a8ab-4414-acf2-7771717d67e9",
+    "songId": "51950c16-9839-4ec4-a887-f7f341e07d61",
+    "songName": "Feliz Navidad",
+    "songArtist": "José Feliciano",
+    "username": "matt",
+    "sungAt": "2026-12-24T01:53:43.444Z",
+    "deletedAt": null
+  },
+  {
+    "id": "f9f589e2-ec4e-4a7a-b03f-26744930b55b",
+    "songId": "cc711c4e-8ce8-45a2-920f-751bb6e25eb0",
+    "songName": "Dominic The Donkey",
+    "songArtist": "Lou Monte",
+    "username": "matt",
+    "sungAt": "2026-12-24T02:19:23.116Z",
+    "deletedAt": null
+  },
+  {
+    "id": "9342592a-d0a4-4d80-9763-fb40573eae65",
+    "songId": "d91dae51-0580-4cc2-bf0a-b40a92f939a7",
+    "songName": "It’s The Most Wonderful Time Of The Year",
+    "songArtist": "Andy Williams",
+    "username": "matt",
+    "sungAt": "2026-12-24T04:09:49.428Z",
+    "deletedAt": null
+  },
+  {
+    "id": "2a933967-9eff-45e0-8106-b3c5f606955a",
+    "songId": "9bddd2bd-2bc4-47e7-8c9d-7b285d3062c0",
+    "songName": "Walking in Memphis",
+    "songArtist": "Marc Cohn",
+    "username": "matt",
+    "sungAt": "2026-12-24T04:10:02.183Z",
+    "deletedAt": null
+  },
+  {
+    "id": "89be6ebc-f1f0-4497-92b7-eabecd7baadb",
+    "songId": "ff32d3b2-cf43-49f8-b98c-531c6ba3be16",
+    "songName": "What’s This",
+    "songArtist": "Danny Elfman",
+    "username": "matt",
+    "sungAt": "2026-12-24T04:10:30.761Z",
+    "deletedAt": null
+  },
+  {
+    "id": "1f58a755-c19e-412b-a871-0ae65020779d",
+    "songId": "582af787-ec2b-4719-8707-3456e2bcf383",
+    "songName": "With a Little Help From My Friends",
+    "songArtist": "Beatles",
+    "username": "matt",
+    "sungAt": "2026-12-24T04:10:40.586Z",
+    "deletedAt": null
   }
 ]
